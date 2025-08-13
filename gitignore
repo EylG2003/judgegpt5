@@ -1,0 +1,29 @@
+# Node modules
+node_modules/
+
+# Build output
+.next/
+dist/
+out/
+.vercel/
+
+# Local env & secrets
+.env
+.env.local
+.env.development
+.env.production
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Case files (large binaries)
+*.pdf
+*.doc
+*.docx
+*.png
+*.jpg
+*.jpeg
+
+# Raw case folder
+cases_raw/
